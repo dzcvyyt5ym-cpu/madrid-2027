@@ -1,0 +1,34 @@
+{
+  "event": {
+    "title": "Richard's Bachelor Party",
+    "destination": "Madrid, Espanha",
+    "year": 2027,
+    "date": "",
+    "updatedAt": "Por atualizar",
+    "intro": "Uma cidade. Um grupo. Histórias para a vida."
+  },
+  "days": [],
+  "info": [
+    {
+      "icon": "⌖",
+      "title": "Destino",
+      "text": "Madrid, Espanha"
+    },
+    {
+      "icon": "✦",
+      "title": "Detalhes",
+      "text": "Mais informações em breve."
+    },
+    {
+      "icon": "☏",
+      "title": "Dúvidas?",
+      "text": "Contacta Humberto ou qualquer um dos padrinhos."
+    }
+  ],
+  "organizers": [
+    "Humberto · Padrinho de honra",
+    "Paulo",
+    "Leo",
+    "Jonathan"
+  ]
+}
